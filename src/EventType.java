@@ -1,0 +1,3 @@
+public enum EventType {
+    ORDER_CREATED,ORDER_PLACED,PAYMENT_FAILED
+}
